@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const config = JSON.parse(await readFile(path.join(ROOT, "profile.config.json"), "utf8"));
-const base = `https://raw.githubusercontent.com/${config.login}/${config.login}/output/`;
+const base = `https://raw.githubusercontent.com/${config.login}/${config.login}/refs/heads/output/`;
 
 function attr(text) {
   return text.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;");
