@@ -1,0 +1,197 @@
+{
+  "login": "DXVSI",
+  "prompt": "dx@fedora",
+  "windowTitle": "~ : fish",
+  "alt": "A Konsole window with split panes. fastfetch for Alex (DXVSI): tech lead, backend and infrastructure, Fedora Linux 44 with KDE Plasma, TypeScript, Go, C++ and Rust. systemctl status agent-team: a team of AI agents builds my own projects, 3,793 tasks closed between Oct 25 and Nov 25, 2026. dnf history: GramMiners, a Telegram Mini App game on TON (2026-09); a team knowledge base on OpenGist and Onyx (2026-04); CTO of an iGaming product under NDA with a team of 7 (2025-04).",
+  "fastfetch": {
+    "logo": {
+      "columns": 40,
+      "rows": 20,
+      "crop": "88%x92%+0+0"
+    },
+    "title": [
+      "Alex",
+      "DXVSI"
+    ],
+    "fields": [
+      [
+        "OS",
+        "Fedora Linux 44 (KDE Plasma) x86_64"
+      ],
+      [
+        "Kernel",
+        "Linux 7.3"
+      ],
+      [
+        "DE",
+        "KDE Plasma 6.8 (Wayland)"
+      ],
+      [
+        "Shell",
+        "fish 4.6"
+      ],
+      [
+        "Terminal",
+        "Konsole 26.08"
+      ],
+      [
+        "CPU",
+        "AMD Ryzen 9 9950X3D (32)"
+      ],
+      [
+        "GPU",
+        "2x AMD Radeon RX 7900 XTX"
+      ],
+      [
+        "Memory",
+        "94 GiB"
+      ],
+      [],
+      [
+        "Role",
+        "Tech lead, backend and infrastructure"
+      ],
+      [
+        "Code",
+        "TypeScript, Go, C++, Rust"
+      ],
+      [
+        "Stack",
+        "Node.js, React, Qt 6, PostgreSQL, Redis"
+      ],
+      [
+        "Infra",
+        "Docker, GitHub Actions, Proxmox, Cloudflare"
+      ],
+      [
+        "Agents",
+        "Claude Code, Codex, Antigravity, Qwen"
+      ],
+      [
+        "Uptime",
+        "{uptime} on GitHub"
+      ],
+      [
+        "Contributions",
+        "{contributions} in the last year"
+      ],
+      [
+        "Packages",
+        "{repos} public repos, {stars} stars, {downloads} downloads"
+      ]
+    ]
+  },
+  "blocks": [
+    {
+      "pane": "left",
+      "command": "systemctl --user status agent-team",
+      "lines": [
+        "{ok|●} {b|agent-team.service} - AI agents for my own projects",
+        "{key|     Loaded:} loaded (6 projects; enabled)",
+        "{key|     Active:} {ok|active (running)} since 2026-09",
+        "{key|      Tasks:} {num|3,793} closed from Oct 25 to Nov 25",
+        "{key|     CGroup:} /user.slice/agent-team.service",
+        "{key|             ├─} {name|pm}      takes my tasks in GitHub issues",
+        "{key|             ├─} {name|leads}   dev, marketing, outreach, games",
+        "{key|             ├─} {name|workers} one per task, own git worktree",
+        "{key|             ├─} {name|gate}    tests that agents can't edit",
+        "{key|             ├─} {name|review}  a model from another vendor",
+        "{key|             └─} {name|router}  picks client, model and effort",
+        "",
+        "{key|Nov 25} model-router: {num|5,897} decisions in a month",
+        "{key|Nov 25} compactor: {num|1,070} compactions on a warm cache",
+        "{key|Nov 25} skills: {num|22} agent skills written for the team"
+      ]
+    },
+    {
+      "pane": "right",
+      "command": "dnf history list",
+      "lines": [
+        "{key|ID  Command line                Date}",
+        "{num| 3}  {b|install gramminers}          {key|2026-09}",
+        "    Telegram Mini App game on TON",
+        "    with real payments, live on",
+        "    mainnet. Fastify, PostgreSQL,",
+        "    Three.js, 13,000+ tests a release.",
+        "{num| 2}  {b|install opengist onyx}       {key|2026-04}",
+        "    Team knowledge base: OpenGist",
+        "    fork with REST API, MCP, SSO;",
+        "    Onyx RAG over Jira and GitHub;",
+        "    Go release gate, attestations.",
+        "{num| 1}  {b|install cto --team=7}        {key|2025-04}",
+        "    CTO of an iGaming product under",
+        "    NDA. Infra from scratch: Docker",
+        "    Compose, GitHub Actions, Proxmox,",
+        "    blue-green deploys, Grafana."
+      ]
+    }
+  ],
+  "list": {
+    "command": "dnf list --installed",
+    "projects": [
+      {
+        "slug": "tryx-linux-gui",
+        "name": "Tryx-Linux-GUI",
+        "repo": "Tryx-Linux-GUI",
+        "arch": "x86_64",
+        "summary": "Control TRYX cooler LCD panels on Linux"
+      },
+      {
+        "slug": "discover-plus",
+        "name": "discover-plus",
+        "repo": "discover-plus",
+        "arch": "x86_64",
+        "summary": "KDE Discover for Fedora with COPR and RPM Fusion"
+      },
+      {
+        "slug": "megawhisper",
+        "name": "MegaWhisper",
+        "repo": "MegaWhisper",
+        "url": "https://dxvsi.github.io/MegaWhisper/",
+        "arch": "x86_64",
+        "summary": "Speech to text: local Whisper or OpenAI API"
+      },
+      {
+        "slug": "gramminers",
+        "name": "GramMiners",
+        "url": "https://gramminers.win",
+        "arch": "noarch",
+        "summary": "Telegram Mini App game on TON, real payments",
+        "status": "live",
+        "action": "play"
+      },
+      {
+        "slug": "egl-fedora",
+        "name": "egl-fedora",
+        "repo": "egl-fedora",
+        "arch": "x86_64",
+        "summary": "Epic Games Launcher RPM, Proton per game"
+      },
+      {
+        "slug": "secretmaster",
+        "name": "SecretMaster",
+        "repo": "SecretMaster-Releases",
+        "url": "https://dxvsi.github.io/SecretMaster-Releases/",
+        "arch": "x86_64",
+        "summary": "Manager for GitHub Actions secrets and variables"
+      },
+      {
+        "slug": "krunner-currency-converter",
+        "name": "krunner-currency-converter",
+        "repo": "krunner-currency-converter",
+        "arch": "x86_64",
+        "summary": "KRunner plugin that converts 150+ currencies"
+      },
+      {
+        "slug": "funlinux",
+        "name": "FunLinux",
+        "repo": "FunLinux",
+        "arch": "noarch",
+        "summary": "fish tools: disks, dnf aliases, keyboard layout fix"
+      }
+    ]
+  },
+  "layout": {
+    "leftColumns": 56
+  }
+}
